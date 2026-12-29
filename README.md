@@ -20,7 +20,7 @@ Each dot is one person. The closer the dots are to the red line, the better the 
 ## What I found
 
 - Sleep and stress have the strongest links to the score. Screen time makes almost no difference.
-- When I added stress, the effect of one hour of sleep dropped from 10.8 to 7.4 points. Stressed people also sleep less in this data, so sleep had been getting some of the credit that belonged to stress.
+- When I added stress, the points linked to one hour of sleep dropped from 10.8 to 7.4 points. Stressed people also sleep less in this data, so sleep had been getting some of the credit that belonged to stress.
 - These are links, not causes.
 
 ## How to run it
