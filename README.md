@@ -32,4 +32,4 @@ Each dot is one person. The closer the dots are to the red line, the better the 
 
 ## Tools
 
-Python, pandas, NumPy, matplotlib and scikit-learn. I used AI as a tutor while learning, and for help with the chart code.
+Python, pandas, NumPy, matplotlib and scikit-learn. I used AI as a tutor for help with the chart code.
